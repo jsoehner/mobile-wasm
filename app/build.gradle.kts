@@ -5,7 +5,6 @@ import java.util.zip.ZipFile
 
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
 }
 
 kotlin {
@@ -126,7 +125,7 @@ tasks.register<Copy>("copyWasmedgeLib") {
 
 android {
     namespace = "com.example.mobilewasm"
-    compileSdk = 34
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.mobilewasm"
@@ -196,17 +195,13 @@ android {
 
     sourceSets {
         getByName("main") {
-            jniLibs.srcDirs(layout.buildDirectory.dir("wasmedge_jniLibs"))
+            jniLibs.directories.add(layout.buildDirectory.dir("wasmedge_jniLibs").get().asFile.absolutePath)
         }
     }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_21
         targetCompatibility = JavaVersion.VERSION_21
-    }
-
-    kotlinOptions {
-        jvmTarget = "21"
     }
 
     buildFeatures {
