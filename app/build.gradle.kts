@@ -195,7 +195,7 @@ android {
 
     sourceSets {
         getByName("main") {
-            jniLibs.srcDirs(layout.buildDirectory.dir("wasmedge_jniLibs"))
+            jniLibs.directories.add(layout.buildDirectory.dir("wasmedge_jniLibs").get().asFile.absolutePath)
         }
     }
 
