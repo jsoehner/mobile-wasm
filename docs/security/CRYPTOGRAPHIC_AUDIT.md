@@ -16,8 +16,8 @@
 | Evaluation Layer | Coverage / Status | Audit Confidence Assessment |
 |---|---|---|
 | **First-Party Code (`src/`, `scripts/`)** | **100% Audited** (1 Crypto Primitive(s) Inventoried across Kotlin (6)) | 🟢 **HIGH** (Direct AST & SAST verified) |
-| **Third-Party Supply Chain** | **66.7%** (18 of 27 dependencies cataloged) | 🟡 MEDIUM (Known profiles assimilated) |
-| **Overall Audit Confidence Score** | **67.9%** | 🟡 MEDIUM (9 unassimilated supply chain dependencies) |
+| **Third-Party Supply Chain** | **71.4%** (20 of 28 dependencies cataloged) | 🟡 MEDIUM (Known profiles assimilated) |
+| **Overall Audit Confidence Score** | **72.4%** | 🟡 MEDIUM (8 unassimilated supply chain dependencies) |
 
 | **System OS Inventory** | **Pending Update** | 🟡 **Warning** (Local OS crypto components not yet inventoried) |
 
@@ -41,7 +41,6 @@
 
 | Dependency Name | Version | Package URL (purl) | Status |
 |---|---|---|---|
-| `dependabot/fetch-metadata` | v3.1.0 | `pkg:github/dependabot/fetch-metadata@v3.1.0` | 🟡 Unassimilated (No upstream CBOM) |
 | `gradle-wrapper` | UNKNOWN | `pkg:maven/org.gradle.wrapper.GradleWrapperMain/gradle-wrapper` | 🟡 Unassimilated (No upstream CBOM) |
 | `gradle/actions/setup-gradle` | v6 | `pkg:github/gradle/actions@v6#setup-gradle` | 🟡 Unassimilated (No upstream CBOM) |
 | `appcompat` | 1.8.0 | `pkg:maven/androidx.appcompat/appcompat@1.8.0` | 🟡 Unassimilated (No upstream CBOM) |
