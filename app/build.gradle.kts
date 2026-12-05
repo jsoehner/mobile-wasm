@@ -125,7 +125,7 @@ tasks.register<Copy>("copyWasmedgeLib") {
 
 android {
     namespace = "com.example.mobilewasm"
-    compileSdk = 34
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.example.mobilewasm"
