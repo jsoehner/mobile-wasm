@@ -1,6 +1,6 @@
 plugins {
     id("com.android.application") version "9.5.3" apply false
-    id("org.owasp.dependencycheck") version "13.0.0"
+    id("org.owasp.dependencycheck") version "13.1.0"
     id("io.gitlab.arturbosch.detekt") version "1.23.8"
 }
 // Apply the plugins to all subprojects
